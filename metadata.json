@@ -1,0 +1,6 @@
+{
+  "name": "Momoza",
+  "description": "100% Pure Veg Momo & Artisan Tea-Coffee Shop in North Lakhimpur, Assam with online ordering, store locator, and loyalty rewards.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
